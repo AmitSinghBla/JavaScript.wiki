@@ -16,17 +16,6 @@ function display(){
 display();
 ```
 
-We can also pass value and return the value from function declaration 
-```javaScript
-function sum(a,b){
-const s = a+b;
-return s;
-}
-// calling the function 
-
-const s = sum(9,10)
-console.log(s);
-```
 
 
 
