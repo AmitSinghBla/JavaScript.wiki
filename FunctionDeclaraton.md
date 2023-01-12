@@ -3,9 +3,7 @@
 In JavaScript we have 3 types of function 
 * Function Declaration
 * Function Expression
-* Arrow Function
-
-### Function Declaration 
+* Arrow Function 
 
 ```javaScript
 // function signature and body we have define
