@@ -1,7 +1,5 @@
  # Function Declaration 
 
- 1. **Functions in JavaScript**
-
 In JavaScript we have 3 types of function 
 * Function Declaration
 * Function Expression
