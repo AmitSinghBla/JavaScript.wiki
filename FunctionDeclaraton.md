@@ -1,4 +1,4 @@
- # Welcome To the complete **JavaScript** Documentation 
+ # Function Declaration 
 
  1. **Functions in JavaScript**
 
