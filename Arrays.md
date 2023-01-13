@@ -12,7 +12,7 @@ console.log(arr);
 ```
 
 # Methods
-1.  push method add the element at the end of the array
+##  Push Method
 
 ```javaScript
 const arr = [1,2,3];
@@ -20,13 +20,14 @@ console.log(arr) // [1,2,3]
 arr.push(4);
 console.log(arr) // [1,2,3,4];
 ```
-2. Unshift method add the element at the start of array
+## unshift Method
+Adding element at the start of array
 
 ```javaScript
 const arr = [1,2,3];
 console.log(arr) // [1,2,3]
 arr.unshift(4);
-console.log(arr);
+console.log(arr);// [1,2,3,4]
 ```
-## Removing Element from the array
+## pop Method
 
