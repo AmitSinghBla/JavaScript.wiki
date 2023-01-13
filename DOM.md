@@ -49,7 +49,7 @@ console.log("keypress Event");
 });
 ```
 
-##Event for any particular Key
+## Event for any particular Key
 so if we want to handle a event for a particular key , so when an event is occured JS thus infact generate a object and that object contains all the information about that event and we can then actually access that object  in the event handler function 
 we need to look at the event in order to figure out which key was pressed and what we just need to do is we need to add a one parameter to that handler function , so as the event occurs JS will call this function with the event object as an argument and using that object we can able to handle event on particular key
 like example
