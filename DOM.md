@@ -22,7 +22,7 @@ obj.add("class1"); // this add method will add the given class from the element
 obj.remove('class2','class3') // this will remove multiple classes
 ```
 
-#Handling an "ESC" keypress Event
+# Handling an "ESC" keypress Event
 
 In order to for Keyboard events we still need to use addEventListener() method, Keyboard Events are so called Global Events because they do not one specific element and for global events like keyboard events we usually listen on the whole Document(object or parent or big Object )
 so when we add Event on Document that means we listen that event everyWhere
