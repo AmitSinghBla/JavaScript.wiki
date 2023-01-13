@@ -1,6 +1,6 @@
 In JavaScript we have 3 types of function 
 # Function Declaration
-we call can this type of function even before delcaration as you can see
+we can call this type of function even before delcaration as you can see
 
 ```javaScript
 // calling the function  before declaration
