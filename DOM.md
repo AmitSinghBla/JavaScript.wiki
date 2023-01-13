@@ -21,3 +21,31 @@ console.log(obj)
 obj.add("class1"); // this add method will add the given class from the element 
 obj.remove('class2','class3') // this will remove multiple classes
 ```
+
+#Handling an "ESC" keypress Event
+
+In order to for Keyboard events we still need to use addEventListener() method, Keyboard Events are so called Global Events because they do not one specific element and for global events like keyboard events we usually listen on the whole Document(object or parent or big Object )
+so when we add Event on Document that means we listen that event everyWhere
+Example
+and for Keyboard we have 3 types of events 
+
+
+1 keypress when we press the continuously this event will trigger
+```javaScript
+document.addEventListener('keypres',function(){
+console.log("keypress Event");
+});
+```
+2 keyup when we press the key and lift up the finger  then the event will trigger 
+```javaScript
+document.addEventListener('keyup',function(){
+console.log("keypress Event");
+});
+```
+3 keydown is trigger as soon as we down the key
+```javaScript
+document.addEventListener('keydown',function(){
+console.log("keypress Event");
+});
+```
+
