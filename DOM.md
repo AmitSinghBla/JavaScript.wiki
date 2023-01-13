@@ -24,7 +24,7 @@ obj.remove('class2','class3') // this will remove multiple classes
 
 # Handling an "ESC" keypress Event
 
-In order to handle Keyboard events we still need to use addEventListener() method, Keyboard Events are so called Global Events because they do not one specific element and for global events like keyboard events we usually listen on the whole Document(object or parent or big Object )
+In order to handle Keyboard events we still need to use addEventListener() method, Keyboard Events are so called Global Events because they do not happen on one specific element and for global events like keyboard events we usually listen on the whole Document(object or parent or big Object )
 so when we add Event on Document that means we listen that event everyWhere
 Example
 and for Keyboard we have 3 types of events 
