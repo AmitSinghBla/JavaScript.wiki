@@ -25,7 +25,7 @@ display();
 ```
 
 # Arrow Function 
-This type of function is used when we have one line function and 
+This type of function is used when we have one line statement function and 
 arrow function don't have it's own this.
 
 ```javaScript
