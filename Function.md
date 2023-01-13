@@ -46,6 +46,9 @@ return s;
 console.log(sum(1,2));
 ```
 
+# Scope and the Scope chain
+
+Scoping : How our program's variable are organized and accessed. "where do variables live?" or "Where we can access a certain variable and , where not".
 
 
 
