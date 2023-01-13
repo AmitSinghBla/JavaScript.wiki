@@ -67,4 +67,15 @@ console.log(arr.include(1)) // true
 console.log(arr.include(10));// false
 ```
 
+# Mutable array Declared with const keyword
+AS you can see the above example like we declare the array with const keyword but we can mutate the array like changing array size by removing element ,pushing new element to the array so that means that the array is still not constant even after declaring it with const keyword so the reason 
+ is in **JavaScript only primitive values are constant** so array is not primitive value
+but if you see in depth what is happening is an array is declaring and reference of array is passed to name of the array which is variable 
+so in actual that variable is a constant means we cannot again assign new array to that variable  like below you can see the example.
+
+```javaScript
+const arr = [1,2,3];
+arr=[1,4,4,2] // it will not work as arr is a constant 
+```
+
 
