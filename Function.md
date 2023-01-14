@@ -50,6 +50,63 @@ console.log(sum(1,2));
 
 Scoping : How our program's variable are organized and accessed. "where do variables live?" or "Where we can access a certain variable and , where not".
 
+**Lexical Scoping**: scoping is controlled by placement of functions and blocks in the code
+ 
+**Scope **:Space or environment in which a certain variable is declared(variable environment in case of functions).There is a global scope, function scope and block scope.
+**Scope of a variable**:Region of our code where a certain variable can be accessed.
+
+
+**Global Scope** : outside of any function or block and
+variables declared in global scope are accessible everywhere.
+```javascipt
+const me = "Amit";
+var x =2;
+let y =3;
+```
+
+**Function Scope** : variables are accessible only inside function , NOT outside and Also called local Scope.
+```javaScript
+function testing(){
+const x = 2;
+var y = 3;
+let z = 4;
+}
+console.log(x) // reference error
+console.log(y) // reference error
+console.log(z) // reference error
+```
+**Block Scope** : variables are accessible only inside block( blocked scope ) like if block , else or any other blocks
+**However this only applies to let and const variables!** , Functions are also blocked scoped (only in Strict Mode).
+```javaScript
+function testing(){
+    if(true){
+      var x = 2;// only accessible to its parent function 
+      let y =3;
+      const z = 4;
+   }
+console.log(x) // output 2
+console.log(y) // reference error
+console.log(z) // reference error
+}
+
+console.log(x) // reference error
+console.log(y) // reference error
+console.log(z) // reference error
+
+// another example 
+if(true){
+    var x = 2;// here the parent is global or window 
+      let y =3;
+      const z = 4;
+}
+
+console.log(x) // output 2
+console.log(y) // reference error
+console.log(z) // reference error
+```
+
+
+
 
 
 
