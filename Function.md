@@ -52,7 +52,7 @@ Scoping : How our program's variable are organized and accessed. "where do varia
 
 **Lexical Scoping**: scoping is controlled by placement of functions and blocks in the code
  
-**Scope **:Space or environment in which a certain variable is declared(variable environment in case of functions).There is a global scope, function scope and block scope.
+**Scope** :Space or environment in which a certain variable is declared(variable environment in case of functions).There is a global scope, function scope and block scope.
 **Scope of a variable**:Region of our code where a certain variable can be accessed.
 
 
