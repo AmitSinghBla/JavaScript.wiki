@@ -163,6 +163,39 @@ function testing(){
 testing();
 ```
 
+and we can also declare same name variable within inner scope and in inner scope only the newly created will be access with that name.
+ 
+```javascript 
+'use strict';
+
+ const x = 3;
+function testing(){
+     const x = 4;
+     {
+         const x = 5
+         console.log(x)// output 5
+     }
+     console.log(x); // output 4
+}
+ console.log(x) //output 3
+testing();
+
+// important example 
+'use strict';
+
+ const x = 3;
+function testing(){
+     const x = 4;
+     {
+         var x = 5 // give error same already declared because this var variable is not blocked scope only function scoped variable.
+         console.log(x)// output 5
+     }
+     console.log(x); // output 4
+}
+ console.log(x) //output 3
+testing();
+
+```
 
 
 
