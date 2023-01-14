@@ -104,6 +104,18 @@ console.log(x) // output 2
 console.log(y) // reference error
 console.log(z) // reference error
 ```
+and remember if we are not using strict mode then function will not be blocked scoped
+ 
+```javaScript
+function testing(){
+   function test(){
+      var x = 2; // only applicable to block scoped now this variable is in function scoped
+   }
+console.log(x) // reference error 
+}
+
+testing();
+```
 
 
 
