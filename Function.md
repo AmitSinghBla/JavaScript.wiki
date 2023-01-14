@@ -76,7 +76,7 @@ console.log(y) // reference error
 console.log(z) // reference error
 ```
 **Block Scope** : variables are accessible only inside block( blocked scope ) like if block , else or any other blocks
-**However this only applies to let and const variables!** , Functions are also blocked scoped (only in Strict Mode). var variables are if in block scoped the these variables will be accessible to parent function only not outside of parent function.
+**However this only applies to let and const variables!** , Functions are also blocked scoped (only in Strict Mode). var variables are if in block scoped then these variables will be accessible to parent function only not outside of parent function.
 ```javaScript
 function testing(){
     if(true){
@@ -104,18 +104,65 @@ console.log(x) // output 2
 console.log(y) // reference error
 console.log(z) // reference error
 ```
-and remember if we are not using strict mode then function will not be blocked scoped
+Another example.
  
 ```javaScript
 function testing(){
    function test(){
       var x = 2; // only applicable to block scoped now this variable is in function scoped
    }
+test();
 console.log(x) // reference error 
 }
 
 testing();
 ```
+# Functions are not blocked scoped 
+
+so if we are not using strict mode then if a function is defined in some block then we can access that function outside that block, means that defined function scope will be upto its parent in which the function is defined  , let us understand with an example.
+
+```javaScript
+//'use strict'; not using strict mode
+
+function testing(){
+       { 
+                     function test(){
+                                 {
+                                      {{var x =3;}}
+                                 }
+                                 console.log(x);// will output 3
+            
+                         }
+       }
+      console.log(x); // reference error 
+     test(); // we can access that function and will get output 3
+}
+
+testing();
+```
+
+Now the above example we will use again, but this time in strict mode and this means the function which is defined in a block is only accessible inside that block .
+
+```javaScript
+'use strict'; //using strict mode
+
+function testing(){
+       { 
+                     function test(){
+                                 {
+                                      {{var x =3;}}
+                                 }
+                                 console.log(x);// will output 3
+            
+                         }
+       }
+      console.log(x); // reference error 
+     test(); // reference error
+}
+
+testing();
+```
+
 
 
 
