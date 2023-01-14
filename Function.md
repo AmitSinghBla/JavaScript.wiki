@@ -76,7 +76,7 @@ console.log(y) // reference error
 console.log(z) // reference error
 ```
 **Block Scope** : variables are accessible only inside block( blocked scope ) like if block , else or any other blocks
-**However this only applies to let and const variables!** , Functions are also blocked scoped (only in Strict Mode).
+**However this only applies to let and const variables!** , Functions are also blocked scoped (only in Strict Mode). var variables are if in block scoped the these variables will be accessible to parent function only not outside of parent function.
 ```javaScript
 function testing(){
     if(true){
@@ -116,6 +116,7 @@ console.log(x) // reference error
 
 testing();
 ```
+
 
 
 
