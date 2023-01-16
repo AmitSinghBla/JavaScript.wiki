@@ -25,8 +25,8 @@ console.log(jonas['firstName']); //we need to specify the string in the square b
 ### Expression within brackets
 ```javascript
 const nameKey ='Name';
-console.log (jonas ['first' + nameKey]); //we can put any expression in the square brackets
-console.log(jonas ['last' + nameKey]);
+console.log (jonas['first' + nameKey]); //we can put any expression in the square brackets
+console.log(jonas['last' + nameKey]);
 ```
 ### Prompt 
 It returns string which we need to store into a variable.
