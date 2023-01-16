@@ -34,3 +34,9 @@ It returns string which we need to store into a variable.
 const interestedIn = prompt("What do you want to know about Jonas? Choose between firstName, lastName, age, profession, and friends");
 console.log(jonas[interestedIn]); // interestedIn is prompt variable which will be evaluated.
 // if this expression exists then it will be automatically true
+```
+# Adding new properties
+```javascript
+jonas.location = 'Spain'; //using dot operator
+jonas['twitter'] = '@jonasSmith'; //using bracket operator
+```
