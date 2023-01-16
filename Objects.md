@@ -65,8 +65,11 @@ lastName: 'Smith',
 birthYear: 1990,
 
 calcAge: function(){
-return 2023 - this.birthYear; 
+//here this is pointing to jonas object
+this.age = 2023 - this.birthYear; //assigning the calculated value into a new property
+return this.age;
 }
 };
 console.log(jonas.calcAge());
+console.log(jonas['calcAge']());
 ```
