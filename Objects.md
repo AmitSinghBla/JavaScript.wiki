@@ -40,3 +40,19 @@ console.log(jonas[interestedIn]); // interestedIn is prompt variable which will 
 jonas.location = 'Spain'; //using dot operator
 jonas['twitter'] = '@jonasSmith'; //using bracket operator
 ```
+# Method
+Any function attached to object is called method. Name of the function will be treated as a property of the object. 
+```javascript
+const jonas = {
+firstName: 'Jonas',
+lastName: 'Smith',
+birthYear: 1990,
+profession: 'teacher',
+friends: ['Peter', 'Steven', 'Michael'],
+
+calcAge: function(birthYear){
+return 2023 - birthyear;
+}
+
+console.log(jonas.calcAge());
+```
