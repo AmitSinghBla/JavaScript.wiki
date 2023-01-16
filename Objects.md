@@ -66,6 +66,7 @@ birthYear: 1990,
 
 calcAge: function(){
 return 2023 - this.birthYear; 
+}
 };
 console.log(jonas.calcAge());
 ```
