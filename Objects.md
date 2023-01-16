@@ -7,7 +7,7 @@ lastName: 'Smith',
 age: 2023 - 1990,
 profession: 'teacher',
 friends: ['Peter', 'Steven', 'Michael'] //array within object.
-}
+};
 //jonas object is having 5 properties, each having some value.
 console.log(jonas); //will print all properties and values of the object
 ```
@@ -51,7 +51,7 @@ birthYear: 1990,
 
 calcAge: function(age){
 return 2023 - age; //returned value needs to be printed in console.
-}
+};
 
 console.log(jonas.calcAge(1990)); //accessing method using dot operator
 console.log(jonas['calcAge'](1990)); //accessing method using bracket operator
@@ -66,4 +66,6 @@ birthYear: 1990,
 
 calcAge: function(){
 return 2023 - this.birthYear; 
-}
+};
+console.log(jonas.calcAge());
+```
