@@ -48,13 +48,22 @@ const jonas = {
 firstName: 'Jonas',
 lastName: 'Smith',
 birthYear: 1990,
-profession: 'teacher',
-friends: ['Peter', 'Steven', 'Michael'],
 
 calcAge: function(age){
-return 2023 - age;
+return 2023 - age; //returned value needs to be printed in console.
 }
 
 console.log(jonas.calcAge(1990)); //accessing method using dot operator
 console.log(jonas['calcAge'](1990)); //accessing method using bracket operator
 ```
+## Passing argument using this 
+this keyword refers to an object.
+```javascript
+const jonas = {
+firstName: 'Jonas',
+lastName: 'Smith',
+birthYear: 1990,
+
+calcAge: function(){
+return 2023 - this.birthYear; 
+}
