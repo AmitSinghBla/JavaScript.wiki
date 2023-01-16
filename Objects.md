@@ -42,6 +42,7 @@ jonas['twitter'] = '@jonasSmith'; //using bracket operator
 ```
 # Method
 Any function attached to object is called method. Name of the function will be treated as a property of the object. 
+## Passing argument maunally
 ```javascript
 const jonas = {
 firstName: 'Jonas',
