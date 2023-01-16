@@ -20,5 +20,17 @@ console.log(jonas.friends.length); // '.length' returns the length of an array
 ```
 ## Bracket Notation
 ```javascript
-console.log(jonas['firstName']); //need to specify the string in the square brackets
+console.log(jonas['firstName']); //we need to specify the string in the square brackets
 ```
+### Expression within brackets
+```javascript
+const nameKey ='Name';
+console.log (jonas ['first' + nameKey]); //we can put any expression in the square brackets
+console.log(jonas ['last' + nameKey]);
+```
+### Prompt 
+It returns string which we need to store into a variable.
+```javascript
+const interestedIn = prompt("What do you want to know about Jonas? Choose between firstName, lastName, age, profession, and friends");
+console.log(jonas[interestedIn]); // interestedIn is prompt variable which will be evaluated.
+// if this expression exists then it will be automatically true
