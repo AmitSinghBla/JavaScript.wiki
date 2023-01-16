@@ -54,5 +54,6 @@ calcAge: function(age){
 return 2023 - age;
 }
 
-console.log(jonas.calcAge(1990)); //accessing method
+console.log(jonas.calcAge(1990)); //accessing method using dot operator
+console.log(jonas['calcAge'](1990)); //accessing method using bracket operator
 ```
