@@ -49,8 +49,10 @@ firstName: 'Jonas',
 lastName: 'Smith',
 birthYear: 1990,
 
-calcAge: function(age){
-return 2023 - age; //returned value needs to be printed in console.
+calcAge: function(year){
+const age = 2023 - year; 
+return age;//returned value needs to be printed in console.
+}
 };
 
 console.log(jonas.calcAge(1990)); //accessing method using dot operator
@@ -70,6 +72,6 @@ this.age = 2023 - this.birthYear; //assigning the calculated value into a new pr
 return this.age;
 }
 };
-console.log(jonas.calcAge());
-console.log(jonas['calcAge']());
+console.log(jonas.calcAge()); //accessing method using dot operator
+console.log(jonas['calcAge']()); //accessing method using bracket operator
 ```
