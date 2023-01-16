@@ -50,9 +50,9 @@ birthYear: 1990,
 profession: 'teacher',
 friends: ['Peter', 'Steven', 'Michael'],
 
-calcAge: function(birthYear){
-return 2023 - birthyear;
+calcAge: function(age){
+return 2023 - age;
 }
 
-console.log(jonas.calcAge());
+console.log(jonas.calcAge(1990)); //accessing method
 ```
