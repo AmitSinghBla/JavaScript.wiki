@@ -196,6 +196,8 @@ function testing(){
 testing();
 
 ```
+## Hoisting and The TDZ 
+
 
 
 
