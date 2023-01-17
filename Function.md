@@ -211,3 +211,23 @@ Before execution , code is scanned for variable declarations and for each variab
     const and let variables               No                            <uninitialized>TDZ                   block
 
     Arrow function                                              Depends if using var or let/const
+
+
+### Temporal Dead zone
+
+The period of time during which let/ const variable cannot be accessed
+```javaScript
+if(true){
+//console.log(`Jonas is a ${job}`); // Reference error cannot access job before initialization 
+//const age = 2023 - 1998;
+//console.log(age);
+// the above three line code in this block is TDZ for job variable means we cannot accessed
+const job = "teacher";
+console.log(x); // reference error x is not defined 
+}
+```
+If you see the reference error are different for job we are getting initialization error and for x we are getting not defined error because job is in temporal dead zone where it still initialized and where engine knows that it will going to be initialized soon and x is not created so it is giving not defined. Because before execution engine scanned the code and set the job variable in the variable environment to uninitialized .When the execution reaches the line where variable is declared and initialized, it is removed the from the temporal dead zone.
+
+Why TDZ?
+Make it easier to avoid and catch errors: accessing variable before declaration is bad practice and should be avoided .
+Make const variable actually work.
