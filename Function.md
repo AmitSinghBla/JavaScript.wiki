@@ -196,15 +196,18 @@ function testing(){
 testing();
 
 ```
-## Hoisting and The TDZ 
+## Hoisting and The TDZ(Temporal Dead Zone) 
 
+**Hoisting**: Makes some types of variables accessible/usable in the code before they are actually declared . "Variables lifted to the top of their scope"
 
+Before execution , code is scanned for variable declarations and for each variable , a new property is created in the environment object.
 
+                                         Hoisted                        Initial Value                       Scope
 
+    Function declaration                  Yes                            Actual Function                    block(in strict mode , otherwise function)
 
+    var variable                          Yes                            undefined                          function 
+    
+    const and let variables               No                            <uninitialized>TDZ                   block
 
-
-
-
-
-
+    Arrow function                                              Depends if using var or let/const
