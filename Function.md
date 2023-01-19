@@ -231,3 +231,132 @@ If you see the reference error are different for job we are getting initializati
 Why TDZ?
 Make it easier to avoid and catch errors: accessing variable before declaration is bad practice and should be avoided .
 Make const variable actually work.
+
+# This Keyword
+Every function has a execution context which includes **Variable Environment**, **Scope Chain** and **This keyword**.
+
+This keyword/variable: 
+1. Special variable that is created for every execution context (every function). Takes the value of (points to ) the **owner** of that function in which the this keyword is used.
+2. This is not static. It depends on how the function is called, and it's value is only assigned when the function is actually called.
+
+          Method  this = <object that is calling the method>
+          Simple function call  this = undefined (in strict mode , Otherwise window in the browser)
+          Arrow function(don't get their own this keyword)   this = < this of surrounding function (lexical this) >
+          Event listener   this = <DOM element that the handler is attached to>
+
+this will never point to function itself and also Not the its variable environment!
+## This Keyword in practice 
+```javaScript
+// calling declaration function 
+function display(){
+console.log(this) 
+}
+display(); // calling display in global and if we are in strict mode
+// then this will be undefined otherwise will point to window object in browser
+
+// calling expression function 
+const display1 = function(){
+console.log(this);
+}
+display(); // display1 will behave same as declaration function 
+
+// calling arrow function 
+const display2 = ()=>{
+console.log(this);
+}
+display2(); // as we know arrow function does not have their own this so it will look for 
+// this in the scope chain so it will find the this of global which is pointing to windows.
+
+
+// using in method
+const john = {
+name:"john",
+method:function(){
+console.log(this);
+},
+method1:()=>{
+console.log(this);
+}
+}
+
+john.method(); // will point to the john object
+john.method1(); // as this is a arrow function which does not have it's own this so it will look into the scope chain and get the global this 
+// pointing to windows object
+```
+
+## Taking some more difficult examples on this
+
+1.example 
+```JavaScript
+var len = 4; // with var keyword variable is inserted into windows object.
+function callback(){
+    console.log(this.len);
+}
+const obj = {
+    len:10,
+    method:function(callback){
+        callback(); // not invoking by some one global call and for this callback function this will point to windows object
+    }
+}
+
+obj.method(callback); // obj invoked method and for method the this will point to obj
+
+// output will be 4.
+```
+
+2. Example
+```javaScript
+const obj = {
+   who: "hello",
+    greet: function(){
+        return `${this.who} World`;
+    },
+    greetings:()=>{
+        return `goodbye ${this.hello}`;
+    }
+}
+obj.greet(); // output hello World
+obj.greetings(); // goodbye undefined.
+```
+In this example while accessing the arrow function as you it doesn't have its own this in the execution context so it will look into the scope and fine the  **this** of global scope which is window object in that window object as it will not find any property with name hello so it will give undefined.
+
+3. Example 
+
+```javaScript
+var length = 6;
+function callback(){
+console.log(this.length);
+}
+
+const obj = {
+    len:10,
+    method:function(callback){
+        arguments[0](); 
+    }
+}
+obj.method(callback);
+```
+In this example calling callback function with arguments object which is owner and this time callback **this** will point to arguments object 
+so will give the arguments length which is 1
+
+4. Example 
+
+```javaScript
+var length = 6;
+const callback=()=>{
+console.log(this.length);
+}
+
+const obj = {
+    len:10,
+    method:function(callback){
+        arguments[0](); 
+    }
+}
+obj.method(callback);
+```
+
+This time we are using arrow function, as we know the arrow function don't have it's own **this** so callback function will look in scope chain and access the **this** of windows object and will output 6.
+
+
+
