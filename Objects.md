@@ -75,3 +75,35 @@ return this.age;
 console.log(jonas.calcAge()); //accessing method using dot operator
 console.log(jonas['calcAge']()); //accessing method using bracket operator
 ```
+
+# Destructuring Objects
+
+We need to give exact same variable name which matches with the property name that we need to retrieve from the object
+
+```javaScript
+const obj = {
+firstName:"Amit",
+middleName:"Pal",
+lastName:"Singh"
+}
+const {firstName,middleName,lastName} = obj;
+console.log(firstName,middleName,lastName) // AmitPalSingh
+// if we  want to give different name 
+const {
+firstName : fname,
+middleName: mName, 
+lastName:lName} = obj;
+console.log(fname,mName,lName) // AmitPalSingh
+```
+## How to destructure object inside a object 
+
+```javaScript
+const obj = {
+    name:"name1",
+    obj2:{
+        name:"name2"
+    }
+}
+const {name, obj2: {name:name2}} = obj; // inside statement say like obj2 = again destructuring 
+console.log(name,name2); // name1name2
+```
