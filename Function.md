@@ -359,4 +359,60 @@ obj.method(callback);
 This time we are using arrow function, as we know the arrow function don't have it's own **this** so callback function will look in scope chain and access the **this** of windows object and will output 6.
 
 
+5. Example
+
+This Example is with object destructuring 
+
+```javaScript
+const obj = {
+    len:10,
+    method:function(){
+        console.log(this)
+    }
+}
+
+obj.method() // this will point to obj object 
+const {method} = obj;
+method() // now the this will point to windows object 
+}
+```
+after object destructuring why method this points to windows 
+if you clearly observe we are calling a method through window means without through any object 
+
+```javaScript
+const obj = {
+    name:"Amit Pal Singh",
+    method:function(){
+       // console.log("We are in method");
+        console.log(this);
+    }
+}
+
+const obj2 ={
+    name: "simran",
+    method:function(){
+        const {method} = obj;
+        method();
+    }
+}
+obj2.method();
+```
+this time also it will point to windows because this time also it is invoked by windows means not by any object .
+
+```javaScript
+const obj2 ={
+    name: "simran",
+    method:function(){
+        function greet(){
+            console.log(this);
+        }
+    greet();
+    }
+}
+obj2.method();
+```
+as we are calling greet method inside without through any object and if it is not in strict mode it will also point to windows because greet method is not invoked by any object so by default it will point to windows.
+
+
+
 
