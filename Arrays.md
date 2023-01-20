@@ -78,4 +78,31 @@ const arr = [1,2,3];
 arr=[1,4,4,2] // it will not work as arr is a constant 
 ```
 
+# Destructuring Array
+Destructuring is a feature of ES6 and it is basically a way of unpacking the values from an array or an object into separate variables. 
+```javaScript
+const arr = [1,2,3];
+const [a,b,c] = arr;
+console.log(a); // 1
+console.log(b); // 2
+console.log(c); // 3
+```
+another example
+```javaScript
+const arr = [1,2,3,["amit","pal","Singh"]];
+const [a,b,c,[firstName,middleName,lastName]];
+console.log(a); //1
+console.log(b); //2
+console.log(c); //3 
+console.log(firstName); //amit
+console.log(middleName); //pal
+console.log(lastName); //Singh
+```
 
+another example if we want to skip some values simply leave blank
+ 
+```javaScript
+const arr = [1,2,3];
+const [, ,c] = arr;
+console.log(c); // 3
+```
