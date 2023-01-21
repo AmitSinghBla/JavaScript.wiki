@@ -106,3 +106,83 @@ const arr = [1,2,3];
 const [, ,c] = arr;
 console.log(c); // 3
 ```
+# The spread operator (...)
+
+The Spread operator allows an iterable to expand in places where 0+ arguments are expected. It is mostly used in the variable array where there is more than 1 value is expected. It allows us the privilege to obtain a list of parameters from an array.
+
+Example: This example shows the  approach to concat the array into another array.
+```javaScript
+
+	// normal array concat() method
+	let arr = [1,2,3];
+	let arr2 = [4,5];
+	
+	arr = arr.concat(arr2); // first approach and will store the new reference array
+
+	arr = [1,2,3,arr2[0],arr2[1]]; // manual approach and will store the new reference array
+	console.log(arr); // [ 1, 2, 3, 4, 5 ]
+
+```
+
+but with spread operator you can see
+```javaScript
+
+	// spread operator doing the concat job
+	let arr = [1,2,3];
+	let arr2 = [4,5];
+	
+	arr = [...arr,...arr2]; // [1,2,3,4,5] the spread operator will expand array elements.
+	console.log(arr); // [ 1, 2, 3, 4, 5 ]
+```
+
+Another Example 
+
+```javascript 
+ function display(one,two,three){
+console.log(one); // valueOne
+console.log(two); // valueTwo
+console.log(three); // valueThree
+}
+let arr=["valueOne","valueTwo","valueThree"];
+display(arr[0],arr[1],arr[2]); // manual approach
+display(...arr) // with spread operator all the elements will expanded and pass as a individual arguments.
+```
+
+## Important Example 
+if you want to copy and array to another array so you can do it with spread operator.
+
+```javaScript
+const arr = [1,2,3];
+const arr2 = arr; // reference will be passed this way 
+arr2[0] = 10;
+console.log(arr); // [10,2,3]
+// but with spread operator you can achieve this 
+const arr3 = [1,2,3];
+const arr4 = [...arr3];
+arr4[0] = 10;
+console.log(arr) // [1,2,3];
+```
+and same applicable for functions as well if you want to pass a array as a copy to a function so you can do it with spread operator suppose 
+like that 
+```javaScript
+funtion display(arr){
+arr[0] = 10;
+console.log(arr) // [10,2,3];
+}
+let arr =  [1,2,3];
+display(arr); // if we pass like that  means we are passing reference of that array
+console.log(arr) // [10,2,3];
+let arr2 =  [1,2,3]; 
+display([...arr2]); // means we are passing new array in which we expanded arr2 elements and created a new reference and passed
+console.log(arr2); // [1,2,3]
+```
+
+not only with with arrays work with all the iterables like string, lists ,maps, sets and not object 
+
+with string 
+
+```javaScript
+const name = "Amit";
+const arr =[...name];
+console.log(arr) // ["A","m","i","t"]
+```
