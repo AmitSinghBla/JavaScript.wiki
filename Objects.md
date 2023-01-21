@@ -107,3 +107,18 @@ const obj = {
 const {name, obj2: {name:name2}} = obj; // inside statement say like obj2 = again destructuring 
 console.log(name,name2); // name1name2
 ```
+
+# Spread Operator (...)
+with spread operator you can copy and object into another object like that 
+
+```javaScript
+const obj = {
+name : "Amit"
+rollNo : 10
+}
+const obj2 ={...obj,class:"10th"} // in which we expanded obj object and added one new property to it as well
+obj2.name = "changed";
+console.log(obj) // {name:"Amit",rollNo:10}
+console.log(obj2) // {name:"changed", rollNo: 10 , class:"10th"}
+
+```
