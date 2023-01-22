@@ -415,3 +415,20 @@ as we are calling greet method inside without through any object and if it is no
 
 
 
+# passing multiple arguments to a function 
+with rest operator we can achieve this 
+
+```javaScript 
+function display(...values){
+console.log(values) // [1,2,3,4]
+}
+display(1,2,3,4);
+```
+
+as you know we can also use arguments right , but we cannot use arguments in arrow function 
+```javaScript
+const display = (...values)=>{
+console.log(values) // [1,2,3,4]
+}
+display(1,2,3,4);
+```
