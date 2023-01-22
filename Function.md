@@ -415,4 +415,3 @@ as we are calling greet method inside without through any object and if it is no
 
 
 
-
