@@ -122,3 +122,54 @@ console.log(obj) // {name:"Amit",rollNo:10}
 console.log(obj2) // {name:"changed", rollNo: 10 , class:"10th"}
 
 ```
+
+
+# REST operator 
+
+We can use this operator in destructuring the object
+
+```javaScript
+let obj = {
+    name:"Amit Pal Singh",
+    rollNo:10,
+    class:"10th"
+}
+const {name,...obj2} = obj
+const {name,...obj2} = {...obj} // this will be same as above statement 
+// because this will spread obj and store into new object and assign 
+console.log(obj2); //{rollNo:10,class:"10th"}
+```
+
+and  if we want to sent object as a copy to a function 
+
+```javaScript
+let obj = {
+    name:"Amit Pal Singh",
+    rollNo:10,
+    class:"10th"
+}
+function display({...obj2}){
+    obj2.name = "sss";
+    console.log(obj2); //{ name: 'sss', rollNo: 10, class: '10th' }
+}
+display(obj);
+console.log(obj);//{ name: 'Amit Pal Singh', rollNo: 10, class: '10th' }
+
+```
+
+copy an object into another 
+
+```javaScript
+let obj = {
+    name:"Amit Pal Singh",
+    rollNo:10,
+    class:"10th"
+}
+ 
+ const obj2 = {...obj}
+ 
+obj2.name = "sss";
+console.log(obj); //{ name: 'Amit Pal Singh', rollNo: 10, class: '10th' }
+console.log(obj2); //{ name: 'sss', rollNo: 10, class: '10th' }
+
+```
