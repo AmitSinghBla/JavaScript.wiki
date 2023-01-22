@@ -199,3 +199,21 @@ console.log(others) // it will display [3,4]
 ``` 
 this rest operator will be used at the end of array while destructuring  and we can use only one rest operator in destructuring 
 
+# The for of Loop
+
+The JavaScript for of statement loops through the values of an iterable object.
+
+It lets you loop over iterable data structures such as Arrays, Strings, Maps, NodeLists, and more:
+
+```javaScript
+const array1 = ['a', 'b', 'c'];
+
+for (const element of array1) {
+  console.log(element);
+}
+
+// Expected output: "a"
+// Expected output: "b"
+// Expected output: "c"
+
+```
