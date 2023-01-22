@@ -160,6 +160,8 @@ console.log(obj);//{ name: 'Amit Pal Singh', rollNo: 10, class: '10th' }
 copy an object into another 
 
 ```javaScript
+
+// first way with destructuring means with Rest operator.
 let obj = {
     name:"Amit Pal Singh",
     rollNo:10,
@@ -171,5 +173,18 @@ let obj = {
 obj2.name = "sss";
 console.log(obj); //{ name: 'Amit Pal Singh', rollNo: 10, class: '10th' }
 console.log(obj2); //{ name: 'sss', rollNo: 10, class: '10th' }
+
+// second way spread operator 
+let obj = {
+    name:"Amit Pal Singh",
+    rollNo:10,
+    class:"10th"
+}
+function display(obj2){
+    obj2.name = "sss";
+    console.log(obj2); //{ name: 'sss', rollNo: 10, class: '10th' }
+}
+display({...obj});
+console.log(obj);//{ name: 'Amit Pal Singh', rollNo: 10, class: '10th' }
 
 ```
