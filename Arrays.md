@@ -186,3 +186,16 @@ const name = "Amit";
 const arr =[...name];
 console.log(arr) // ["A","m","i","t"]
 ```
+
+# The rest operator 
+
+if ... are placed on left of assignment operator then it will be used a rest operator and if used on right side it is used as spread operator
+
+```javaScript
+let arr =[1,2,3,4];
+let arr2 = [...arr]; // it will be used as a spread operator
+let [a,b,...others ] = arr // 
+console.log(others) // it will display [3,4]
+``` 
+this rest operator will be used at the end of array while destructuring  and we can use only one rest operator in destructuring 
+
