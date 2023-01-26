@@ -68,9 +68,9 @@ console.log(arr.include(10));// false
 ```
 
 # Mutable array Declared with const keyword
-AS you can see the above example like we declare the array with const keyword but we can mutate the array like changing array size by removing element ,pushing new element to the array so that means that the array is still not constant even after declaring it with const keyword so the reason 
+AS you can see the above example like we declare the array with const keyword but we can mutate the array like changing array size by removing element ,pushing new element to the array, that means the array is still not constant even after declaring it with const keyword  the reason 
  is in **JavaScript only primitive values are constant** so array is not primitive value
-but if you see in depth what is happening is an array is declaring and reference of array is passed to name of the array which is variable 
+but if you see in depth what is happening an array is declared and reference of array is passed to the name of the array which is variable 
 so in actual that variable is a constant means we cannot again assign new array to that variable  like below you can see the example.
 
 ```javaScript
@@ -149,7 +149,7 @@ display(...arr) // with spread operator all the elements will expanded and pass 
 ```
 
 ## Important Example 
-if you want to copy and array to another array so you can do it with spread operator.
+if we want to copy and array to another array  we can do it with spread operator.
 
 ```javaScript
 const arr = [1,2,3];
