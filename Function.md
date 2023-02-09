@@ -155,6 +155,7 @@ function testing(){
                                  console.log(x);// will output 3
             
                          }
+                     test();
        }
       console.log(x); // reference error 
      test(); // reference error
