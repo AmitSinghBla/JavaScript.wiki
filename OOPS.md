@@ -22,3 +22,7 @@ const xyz = new Person('xyz',2000);
 ```
 Take Person Constructor Function as a blueprint with which we are able to create new houses in real world (objects with actual data) 
 
+amit , simran and xyz are instance of Person.
+```javascript
+console.log(amit instanceof Person); //true
+```
