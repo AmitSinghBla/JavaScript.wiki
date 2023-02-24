@@ -37,4 +37,16 @@ Person.prototype.calcAge = function(){
 };
 
 amit.calcAge(); // amit doesn't contain the calcAge method but we are able to access because of prototypal inheritance
+console.log(amit.__proto__); // to check prototype
+console.log(Person.prototype.isPrototypeOf(amit)); // true
+
+// .prototypeOfLinkedObjects
+
+Person.prototype.species = 'Homo Sapiens';
+console.log(amit.species);
+
+console.log(amit.hasOwnProperty('firstName')); // true
+console.log(amit.hasOwnProperty('species')); // false
+
 ```
+Working - Any object always has access to the methods and properties from its prototype. Prototype of amit, simran and xyz is Person.prototype.
