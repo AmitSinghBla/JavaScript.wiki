@@ -1,5 +1,5 @@
 # Constructor Function 
-We can use constructor function to built an object using a function. It is completely a normal function but the only difference between a regular function and constructor function is that **we call it with the new operator**. Construction Function always starts with capital letter. We can only declare it as regular or expression function but not as arrow function as it doesn't have its own this keyword.
+We can use constructor function to built an object using a function. It is completely a normal function but the only difference between a regular function and constructor function is that **we call it with the new operator**. Construction Function always starts with capital letter. We can only declare it as regular or expression function but not as arrow function as it doesn't have its own this keyword.** We can create as many different objects as we want.**
 BTS when we call function using new operator :
 1. New {} is created // empty object 
 2. Function is called, this = {} // this keyword is the new empty object and it will point to new object
@@ -14,6 +14,11 @@ const Person = function(firstName, birthYear){
     this.bYear = birthYear; // different property name will also work
 };
 
-const a = new Person('Amit',1998); // storing returned object into a
-console.log(a);
+const amit = new Person('Amit',1998); // storing returned object into a
+console.log(amit);
+
+const simran = new Person('Simran',1996);
+const xyz = new Person('xyz',2000);
 ```
+Take Person Constructor Function as a blueprint with which we are able to create new houses in real world (objects with actual data) 
+
