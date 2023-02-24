@@ -6,7 +6,7 @@ BTS when we call function using new operator :
 3. {} is linked to prototype
 4. Function automatically returns {} // at this point object will not be empty
 
-```
+```javascript
 const Person = function(firstName, birthYear){
     console.log(this); // this will point to empty object i.e. Person {}
 //adding properties to object
