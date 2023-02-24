@@ -26,3 +26,15 @@ amit , simran and xyz are instance of Person.
 ```javascript
 console.log(amit instanceof Person); //true
 ```
+# Prototype
+Each and every function in JavaScript automatically has a property called prototype that includes constructor functions. Every object that is created by a certain constructor function will get access to all the methods and properties that we define on the constructors prototype property.
+
+```javascript
+console.log(Person.prototype);
+// Only one copy of calcAge function exists thus reusable
+Person.prototype.calcAge = function(){
+    console.log(2037 - this.birthYear);
+};
+
+amit.calcAge(); // amit doesn't contain the calcAge method but we are able to access because of prototypal inheritance
+```
