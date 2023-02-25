@@ -53,5 +53,4 @@ Note - Any object always has access to the methods and properties from its proto
 ## Working
 constructor function has a prototype property, which is an object and inside that object we have defined calcAge method. 
 Person.prototype itself has a reference back to Person which is constructor Property. So, Person.prototype.constructor will point back to Person itself. Person.prototype is actually not prototype of person but of all the objects that are created through the Person function.
-How an object is created : When we call any function with new operator the first thing will happen that an empty object will be created instantly.
-this keyword in constructor function call is set to the new object. Inside function execution context this is the new empty object.
+The new object is linked (__proto__property) to the constructor function's prototype property
