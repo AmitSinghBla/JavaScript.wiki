@@ -50,3 +50,40 @@ console.log(amit.hasOwnProperty('species')); // false
 
 ```
 Note - Any object always has access to the methods and properties from its prototype. Prototype of amit, simran and xyz is Person.prototype.
+# Classes
+Classes are just special type of functions. BTS it works like functions, thus we have class expression and class declaration.
+All of the methods in the class outside of the constructor will be on the prototype of the object.
+1. Classes are NOT hoisted
+2. Classes are first-class citizens
+3. Classes are executed in strict mode
+```javascript
+// Class expression
+// const PersonCl = class {}
+
+// Class declaration
+class PersonCl {
+    // method of class
+    constructor(fullName, birthYear) { // arguments will be the properties of the object
+      this.fullName = fullName;
+      this.birthYear = birthYear;
+    }
+    // Methods will be added to .prototype property
+    calcAge(){
+        console.log(2023 - this.birthYear);
+    }
+    greet() {
+        console.log(`Hey ${this.fullName}`);
+    }
+    
+}
+
+const amit = new PersonCl('Amit',1998);
+console.log(amit); // PersonCl {fullName: 'Amit', birthYear: 1998}
+amit.calcAge(); // 25
+console.log(amit.__proto__ === PersonCl.prototype); // true
+
+// PersonCl.prototype.greet = function () {
+//   console.log(`Hey ${this.firstName}`);
+// };
+amit.greet();
+```
