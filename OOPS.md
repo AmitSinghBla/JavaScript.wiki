@@ -87,3 +87,31 @@ console.log(amit.__proto__ === PersonCl.prototype); // true
 // };
 amit.greet();
 ```
+# Setters and Getters
+In JavaScript, there are two kinds of object properties:
+Data properties
+Accessor properties
+```javascript
+const student = {
+    // data property
+    firstName: 'Amit',
+    // accessor property(getter)
+    get getName() {    // getName() is created to access the property of an object.
+        return this.firstName;
+    },
+    //accessor property(setter)
+    set changeName(newName) {
+        this.firstName = newName;
+    }
+};
+// accessing data property
+console.log(student.firstName); // Amit
+
+// accessing getter methods
+// when accessing the value, we access the value as a property.
+console.log(student.getName); // Amit
+
+// change(set) object property using a setter
+student.changeName = 'Singh';
+console.log(student.firstName); // Singh
+```
