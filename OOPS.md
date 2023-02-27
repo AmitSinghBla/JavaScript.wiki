@@ -50,7 +50,3 @@ console.log(amit.hasOwnProperty('species')); // false
 
 ```
 Note - Any object always has access to the methods and properties from its prototype. Prototype of amit, simran and xyz is Person.prototype.
-## Working
-constructor function has a prototype property, which is an object and inside that object we have defined calcAge method. 
-Person.prototype itself has a reference back to Person which is constructor Property. So, Person.prototype.constructor will point back to Person itself. Person.prototype is actually not prototype of person but of all the objects that are created through the Person function.
-The new object is linked (__proto__property) to the constructor function's prototype property
