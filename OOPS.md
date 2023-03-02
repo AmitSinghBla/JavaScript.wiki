@@ -115,3 +115,50 @@ console.log(student.getName); // Amit
 student.changeName = 'Singh';
 console.log(student.firstName); // Singh
 ```
+
+# Inheritance between Classes and Constructor functions
+We will make Student(Child) inherit from the Person(Parent). That mean Student can use Person methods
+```javascript
+// ---- INHERITANCE ----    ( btw prototype properties of 2 diff constructor functions )
+// Parent
+const Person = function(firstName, birthYear){
+    this.firstName = firstName;
+    this.birthYear = birthYear;
+}
+// Adding prototype property to Person
+Person.prototype.calcAge = function (){
+    console.log(2023 - this.birthYear, 'Inside Person Function');
+}
+
+// Child
+const Student = function(firstName, birthYear, course){
+//Duplicate code
+    // this.firstName = firstName;
+    // this.birthYear = birthYear;
+    console.log(this, 'Inside Student function'); // Student {}
+    // Person(firstName, birthYear); // Error, as we are calling constructor function as regular function whose this keyword is undefined
+    // Solution : we need to manually set this keyword
+    Person.call(this, firstName, birthYear); // this pointing to Student{}
+    this.course = course;   
+}
+Student.prototype = Object.create(Person.prototype); // linking two prototype objects
+// Student.prototype is empty as Object.create returns empty object. So now we can methods to Student.
+// Adding prototype property to Student
+Student.prototype.introduce = function(){
+    console.log(`My name is ${this.firstName} and I study ${this.course}`);
+}
+
+const amit = new Student('Amit', 1998, 'CS');
+amit.introduce();
+amit.calcAge();
+
+Student.prototype.constructor = Student;
+console.dir(Student.prototype.constructor);
+
+console.log(amit.__proto__);
+console.log(amit.__proto__.__proto__);
+
+console.log(amit instanceof Student); // true
+console.log(amit instanceof Person); // true
+console.log(typeof(Student)); // function
+```
