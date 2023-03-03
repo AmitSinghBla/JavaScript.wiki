@@ -162,3 +162,31 @@ console.log(amit instanceof Student); // true
 console.log(amit instanceof Person); // true
 console.log(typeof(Student)); // function
 ```
+# Inheritance between Classes
+```javascript
+// Parent Class
+class PersonCl {
+    constructor(firstName, birthYear){
+        this.firstName = firstName;
+        this.birthYear = birthYear;
+    }
+    calcAge(){
+        console.log('Amit age is' , 2023 - this.birthYear);
+    }
+}
+
+// Child Class
+class StudentCl extends PersonCl{
+    constructor(firstName, birthYear, course){
+        super(firstName, birthYear); // super function of parent class
+        this.course = course;
+    }
+    introduce(){
+        console.log(`My name is ${this.firstName} and I study ${this.course}`);
+    }
+}
+
+const amit = new StudentCl('Amit',1998,'CS');
+amit.calcAge();
+amit.introduce();
+```
